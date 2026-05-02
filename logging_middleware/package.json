@@ -1,0 +1,19 @@
+{
+  "name": "logging-middleware",
+  "version": "1.0.0",
+  "description": "Reusable logger for the notification system",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "scripts": {
+    "test": "node -e \"console.log('logging middleware ready')\""
+  },
+  "keywords": [
+    "logging",
+    "middleware"
+  ],
+  "author": "",
+  "license": "ISC"
+}
