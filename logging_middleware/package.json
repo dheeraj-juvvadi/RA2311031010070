@@ -8,7 +8,7 @@
     ".": "./index.js"
   },
   "scripts": {
-    "test": "node -e \"console.log('logging middleware ready')\""
+    "test": "node --test"
   },
   "keywords": [
     "logging",
